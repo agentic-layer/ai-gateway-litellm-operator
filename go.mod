@@ -5,7 +5,7 @@ go 1.26.7
 require (
 	github.com/agentic-layer/agent-runtime-operator v0.28.1
 	github.com/onsi/ginkgo/v2 v2.36.0
-	github.com/onsi/gomega v1.44.0
+	github.com/onsi/gomega v1.45.0
 	gopkg.in/yaml.v3 v3.0.1
 	k8s.io/api v0.37.4
 	k8s.io/apimachinery v0.37.4
